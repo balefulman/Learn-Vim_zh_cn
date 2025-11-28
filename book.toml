@@ -1,0 +1,7 @@
+[book]
+title = "Learn Vim 中文"
+language = "zh_CN"
+
+[output.epub]
+enabled = true
+css = true

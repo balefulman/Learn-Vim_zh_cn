@@ -207,7 +207,3 @@ verb + noun
 
 学习这种模式并且理解其中的含义，这是聪明的学习方式。
 
-## 链接
-- [目录](./directory.md)
-- 上一部分 [Ch 3 - 打开和搜索文件](./ch03_searching_files.md)
-- 下一部分 [Ch 5 - 移动文件](./ch05_moving_in_file.md)

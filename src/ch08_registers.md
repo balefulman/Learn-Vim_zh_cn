@@ -266,8 +266,4 @@ set clipboard=unnamed
 
 Vim寄存器非常强大，合理使用的话能够避免你输入数不清的重复文本。但是现在，是时候学习一下宏命令了。
 
-## 链接
 
-- [目录](./directory.md)
-- 上一部分 [Ch 7 - 点命令](./ch07_the_dot_command.md)
-- 下一部分 [Ch 9 - 宏](./ch09_macros.md)

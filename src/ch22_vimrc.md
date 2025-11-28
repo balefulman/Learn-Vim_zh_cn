@@ -205,19 +205,19 @@ let mapleader = "\<space>"
 如果您进行键盘映射时不使用禁止递归，下面例子演示了会发生什么。假设您想给 `B` 添加一个键盘映射，用来在一行的末尾添加一个分号，然后跳回前一个词组（回想一下，`B` 是Vim普通模式的一个导航命令，用来跳回前一个词组)。 
 
 ```
-nmap B A;<esc>B
+nmap B A;`<Esc>`B
 ```
 
-当您按下 `B` ...哦豁，Vim开始失控了，开始无止尽的添加`;`（用 `Ctrl-c`终止）。为什么会发生这样的情况？因为在键盘映射 `A;<esc>B`中，这个 `B`不再是Vim原生的导航命令，它已经被映射到您刚才创建的键盘映射中了。这是您实际上执行的操作序列：
+当您按下 `B` ...哦豁，Vim开始失控了，开始无止尽的添加`;`（用 `Ctrl-c`终止）。为什么会发生这样的情况？因为在键盘映射 `A;`<Esc>`B`中，这个 `B`不再是Vim原生的导航命令，它已经被映射到您刚才创建的键盘映射中了。这是您实际上执行的操作序列：
 
 ```
-A;<esc>A;<esc>A;<esc>A;esc>...
+A;`<Esc>`A;`<Esc>`A;`<Esc>`A;esc>...
 ```
 
 要解决这个问题，您需要指定键盘映射禁止递归：
 
 ```
-nnoremap B A;<esc>B
+nnoremap B A;`<Esc>`B
 ```
 
 现在再按一下 `B` 试试。这一次它成功地在行尾添加了一个 `;`，然后跳回到前一个词组。这个映射中的 `B` 就表示Vim原生的 `B`了。
@@ -225,7 +225,7 @@ nnoremap B A;<esc>B
 Vim针对不同的模式有不同的键盘映射命令。如果您想创建一个插入模式下的键盘映射 `jk`，用来退出插入模式：
 
 ```
-inoremap jk <esc>
+inoremap jk `<Esc>`
 ```
 
 其他模式的键盘映射命令有：`map`（普通、可视、选择、以及操作符等待模式）， `vmap`（可视、选择）， `smap`（选择）， `xmap`（可视）， `omap`（操作符等待模式）， `map!`（插入、命令行）， `lmap`（插入，命令行，Lang-arg模式）， `cmap`（命令行）， 还有`tmap`（终端任务）。在这里我不会详细的讲解它们，要了解更多信息，查阅 `:h map.txt`。
@@ -291,7 +291,7 @@ endfunc
 在 `~/.vim/settings/mappings.vim` 里面:
 
 ```
-inoremap jk <esc>
+inoremap jk `<Esc>`
 nnoremap <silent> <C-f> :GFiles<CR>
 nnoremap <Leader>tn :call ToggleNumber()<CR>
 ```
@@ -349,7 +349,7 @@ endfunc
 " }}}
 
 " mappings {{{
-inoremap jk <esc>
+inoremap jk `<Esc>`
 nnoremap <silent> <C-f> :GFiles<CR>
 nnoremap <Leader>tn :call ToggleNumber()<CR>
 " }}}
@@ -399,7 +399,3 @@ vim -u ~/.vimrc-backup
 
 Vimrc是定制Vim时的一个重要组件，学习构建您的Vimrc最好是首先阅读他人的vimrc文件，然后逐渐地建立自己的。最好的vimrc并不是谁谁谁使用的，而是最适合您的工作需要和编辑风格的。
 
-## 链接
-- [目录](./directory.md)
-- 上一部分 [Ch 21 - 多文件操作](./ch21_multiple_file_operations.md)
-- 下一部分 [Ch 23 - Vim软件包](./ch23_vim_packages.md)

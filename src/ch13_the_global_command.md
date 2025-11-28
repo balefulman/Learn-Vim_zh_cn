@@ -192,7 +192,7 @@ console.log("three: ", three);
 请注意，带有"const"的行没有分号。让我们创建一个宏，以在寄存器"a"的这些行的末尾添加逗号：
 
 ```
-qa0A;<esc>q
+qa0A;`<Esc>`q
 ```
 
 如果您需要复习，请查看有关宏的章节。现在运行：
@@ -551,7 +551,4 @@ const arrayA = [
 
 既然您已经知道全局命令的功能强大，那么让我们学习如何使用外部命令来增加工具库。
 
-## 链接
-- [目录](./directory.md)
-- 上一部分 [Ch 12 - 搜索和替换](./ch12_search_and_substitute.md)
-- 下一部分 [Ch 14 - 外部命令](./ch14_external_commands.md)
+

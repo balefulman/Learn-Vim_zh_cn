@@ -186,7 +186,3 @@ Vim将为 `drinks.txt`所在 *窗口*再创建一个 *单独*的位置列表，�
 
 就像前面已经说过的，您现在已经掌握了Vim的编辑功能。恭喜您！
 
-## 链接
-- [目录](./directory.md)
-- 上一部分 [Ch 20 - 视图、会话和 Viminfo](./ch20_views_sessions_viminfo.md)
-- 下一部分 [Ch 22 - Vimrc](./ch22_vimrc.md)

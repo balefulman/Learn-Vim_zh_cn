@@ -367,7 +367,3 @@ autocmd BufWinEnter *.txt silent loadview
 
 当您学习折叠时，请从手动折叠开始，因为它可以随学随用。然后逐渐学习不同的技巧来使用缩进和标志折叠。最后，学习如何使用语法和表达式折叠。您甚至可以使用后两个来编写您自己的 Vim 插件。
 
-## 链接
-- [目录](./directory.md)
-- 上一部分 [Ch 16 - 标签](./ch16_tags.md)
-- 下一部分 [Ch 18 - Git](./ch18_git.md)
